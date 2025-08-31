@@ -1,0 +1,1 @@
+Built an interactive quiz web application using HTML, CSS, and JavaScript. The project features multiple-choice questions, score tracking, and dynamic feedback, showcasing my skills in DOM manipulation, user interaction, and responsive design.
